@@ -15,7 +15,12 @@ Daarna heeft Luuk een klein ontwerp gemaakt voor de website en zijn alle pagina'
 
 ![Untitled](https://user-images.githubusercontent.com/60781257/205965295-c0ebfefe-ee2b-4707-be95-24a63ad0046a.png)
 
-
 ## Bouwen
+Het bouwen in een groot team is soms nog wel een uitdaging. Dat is omdat je niet altijd even goed weet wat de rest aan het doen is en hoe hun de opdrachten zien. Of omdat je niet zeker weet of het werk eignelijk wel gedaan wordt. Er waren een hele hoop mensen uit het groepje steeds niet en dat maakt het best lastig. Uiteindelijk hebben we een goeie website neergezet met leuke technieken er achter.
+
+Voor mij waren de `<pre>` en `<code>` tags helemaal nieuw. Het was in het begin een beetje lastig omdat de code die ik neerzette in de `<pre>` tags te veel insprong. Dit komt omdat hier de letterlijke tekst wordt weergegeven, dat betekend dat alle tabjes ook worden meegestuurd naar de webpagina toe.
+
+![Untitled](https://user-images.githubusercontent.com/60781257/205966573-8514b3c5-09b0-4b7e-90bf-ec85740faba9.png)
+
 ## Testen
 ## Intergreren
