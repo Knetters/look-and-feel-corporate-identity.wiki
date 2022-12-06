@@ -4,7 +4,13 @@ Ontwerp en maak voor een opdrachtgever een component of website op basis van een
 In de wiki zal ik uitleggen hoe het proces ging en waarom ik voor bepaalde keuzes heb gekozen.
 
 ## Analyseren
+Aan het begin van de sprint zijn we met het hele coding the curbs team gaan zitten. Voor zover die gene aanwezig waren dan. We hebben alle componenten van de bestaande coding the curbs website onderzocht en verzameld in categorieen. Het was de opdracht om een webpagina te maken waarop je ziet hoe de site zich gedraagd en waarom bepaalde elementen op bepaalde plekken zitten met live voorbeelden en code. Daarna ben ik gaan kijken welke onderdelen ik vanuit de styleguid kan toepassen op mijn huidige project voor coding the curbs. Mijn plan was al om een formulier te maken en dat kwam goed uit. Ik heb onderzoek gedaan naar een inlog formulier. De bedoeling was om met javascript in te kunnen loggen en dat heeft gewerkt.
+
 ## Ontwerpen
+Voor de styleguide hadden we in het begin als groep niet echt een vast ontwep waar we ons aan hielden. Ik ben gegaan voor een twee column layout en dat is er zo uit gekomen:
+
+https://user-images.githubusercontent.com/60781257/202399681-62717b9e-cdda-43c3-8153-02099c947a34.png
+
 ## Bouwen
 ## Testen
 ## Intergreren
