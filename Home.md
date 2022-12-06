@@ -74,6 +74,10 @@ function validate() {
 }
 ```
 
-Dit is een simpele funcite waar je aan de hand van gegeven waardes controleerd of ze juist zijn of niet met if statements. Een admin kan alleen inloggen als het wachtwoord en de gebruikersnaam exact admin is. Doormiddel van de funcite acceptLogin() veegt het inlog vnster weg en kan je de webapplicatie bedienen.
+Dit is een simpele funcite waar je aan de hand van gegeven waardes controleerd of ze juist zijn of niet met if statements. Een admin kan alleen inloggen als het wachtwoord en de gebruikersnaam exact admin is. Doormiddel van de funcite acceptLogin() veegt het inlog vnster weg en kan je de webapplicatie bedienen. In de toekomst heb ik het plan om sessions te gebruiken waarbij je ingelogd blijft met je account. Als je op dit moment de website ververst moet je weer opnieuw inloggen.
+
 ## Testen
+Het inloggen ging niet in een keer goed dus ik heb veel moeten testen. Ik heb op internet verschillende manieren van hard-coded inloggen gevonden en ik heb de juiste gebruikt.
+
 ## Intergreren
+Ik heb doormiddel van github mijn veranderingen kunnen toepassen en live kunnen zetten op het internet. Samen met Milan werk ik in één project dus daarom is het handig dat het ergens centraal staat waar we allebij makkelijk bij kunnen komen om er aan te werken.
