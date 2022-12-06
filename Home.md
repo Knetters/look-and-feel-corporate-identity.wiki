@@ -9,7 +9,7 @@ Aan het begin van de sprint zijn we met het hele coding the curbs team gaan zitt
 ## Ontwerpen
 Voor de styleguide hadden we in het begin als groep niet echt een vast ontwep waar we ons aan hielden. Ik ben gegaan voor een twee column layout en dat is er zo uit gekomen:
 
-https://user-images.githubusercontent.com/60781257/202399681-62717b9e-cdda-43c3-8153-02099c947a34.png
+![](https://user-images.githubusercontent.com/60781257/202399681-62717b9e-cdda-43c3-8153-02099c947a34.png)
 
 ## Bouwen
 ## Testen
