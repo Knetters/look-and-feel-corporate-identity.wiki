@@ -20,7 +20,16 @@ Het bouwen in een groot team is soms nog wel een uitdaging. Dat is omdat je niet
 
 Voor mij waren de `<pre>` en `<code>` tags helemaal nieuw. Het was in het begin een beetje lastig omdat de code die ik neerzette in de `<pre>` tags te veel insprong. Dit komt omdat hier de letterlijke tekst wordt weergegeven, dat betekend dat alle tabjes ook worden meegestuurd naar de webpagina toe.
 
-![Untitled](https://user-images.githubusercontent.com/60781257/205966573-8514b3c5-09b0-4b7e-90bf-ec85740faba9.png)
+```
+<!--			-->::placeholder { 
+<!--			-->	color: var(--gray);
+<!--			-->}
+
+<!--			-->.isEmpty::placeholder {
+<!--			-->	color: var(--red);
+<!--			-->}
+
+```
 
 Misschien niet de beste manier. Maar het werkt!
 
