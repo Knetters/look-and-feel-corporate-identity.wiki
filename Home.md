@@ -22,5 +22,46 @@ Voor mij waren de `<pre>` en `<code>` tags helemaal nieuw. Het was in het begin 
 
 ![Untitled](https://user-images.githubusercontent.com/60781257/205966573-8514b3c5-09b0-4b7e-90bf-ec85740faba9.png)
 
+Misschien niet de beste manier. Maar het werkt!
+
+Na de styleguide ben ik zoals eerder vermeld gaan werken aan mijn eigen project. Veel fijner want Milan en ik delen het zelfde brein op het gebied van websites maken. Ik vond het leuk om een inlog pagina te maken in JavaScipt. Het is echter wel hard-coded maar dat moet de pret niet bederven. Dit is mijn inlog functie in JavaScript.
+
+```function acceptLogin() {
+    inlog.classList.toggle("active")
+}
+
+var attempt = 3;
+
+function validate() {
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    if (username == "admin" && password == "admin") {
+        acceptLogin();
+    return false;
+    }
+
+    if (username == "Milan" && password == "worst") {
+        acceptLogin();
+    return false;
+    }
+
+    if (username == "Thomas" && password == "kaas") {
+        acceptLogin();
+    return false;
+    }
+
+    else {
+        attempt --;
+        alert("You have left "+attempt+" attempts");
+
+    if(attempt == 0) {
+        document.getElementById("username").disabled = true;
+        document.getElementById("password").disabled = true;
+        document.getElementById("submit").disabled = true;
+        return false;
+        }
+    }
+}```
 ## Testen
 ## Intergreren
