@@ -28,7 +28,6 @@ Voor mij waren de `<pre>` en `<code>` tags helemaal nieuw. Het was in het begin 
 <!--			-->.isEmpty::placeholder {
 <!--			-->	color: var(--red);
 <!--			-->}
-
 ```
 
 Misschien niet de beste manier. Maar het werkt!
