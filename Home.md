@@ -11,6 +11,7 @@ Voor de styleguide hadden we in het begin als groep niet echt een vast ontwep wa
 
 ![](https://user-images.githubusercontent.com/60781257/202399681-62717b9e-cdda-43c3-8153-02099c947a34.png)
 
+Daarna heeft Luuk een klein ontwerp gemaakt voor de website en zijn alle pagina's samengevoegd. Ik heb mezelf daarna aan het ontwerp van de coding the curbs website gehouden doormiddel van de styleguide die gemaakt is.
 ## Bouwen
 ## Testen
 ## Intergreren
