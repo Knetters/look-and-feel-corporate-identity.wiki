@@ -26,7 +26,8 @@ Misschien niet de beste manier. Maar het werkt!
 
 Na de styleguide ben ik zoals eerder vermeld gaan werken aan mijn eigen project. Veel fijner want Milan en ik delen het zelfde brein op het gebied van websites maken. Ik vond het leuk om een inlog pagina te maken in JavaScipt. Het is echter wel hard-coded maar dat moet de pret niet bederven. Dit is mijn inlog functie in JavaScript.
 
-```function acceptLogin() {
+```
+function acceptLogin() {
     inlog.classList.toggle("active")
 }
 
@@ -62,6 +63,7 @@ function validate() {
         return false;
         }
     }
-}```
+}
+```
 ## Testen
 ## Intergreren
